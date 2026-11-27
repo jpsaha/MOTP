@@ -23,6 +23,9 @@
 {% assign default_subject = '' %}
 
 {% case page.title %}
+  {% when 'Pre-RMO' %}
+    {% assign default_competition = 'prmo' %}
+
   {% when 'IOQM' %}
     {% assign default_competition = 'ioqm' %}
 

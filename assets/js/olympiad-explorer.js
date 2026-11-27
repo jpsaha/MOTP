@@ -35,6 +35,7 @@ document.addEventListener("DOMContentLoaded", function () {
   };
 
   const CONTESTS = {
+    prmo: "Pre-RMO",
     ioqm: "IOQM",
     rmo: "RMO",
     inmo: "INMO"
@@ -261,7 +262,7 @@ document.addEventListener("DOMContentLoaded", function () {
   // ------------------------------------------------------------
 
   function populateContests() {
-    const contestOrder = ["ioqm", "rmo", "inmo"];
+    const contestOrder = ["prmo", "ioqm", "rmo", "inmo"];
 
     const contests = contestOrder.filter(contest =>
       problems.some(p => p.contest === contest)
