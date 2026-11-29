@@ -1,0 +1,69 @@
+/* ============================================================
+   Olympiad Problem Page
+   ============================================================ */
+
+.olympiad-problem-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding-bottom: 2rem;
+
+  .problem-page-header {
+    margin-bottom: 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+
+  .problem-breadcrumb {
+    margin-bottom: 0.5rem;
+    color: var(--global-text-color-light);
+    font-size: 0.9rem;
+  }
+
+  .problem-page-content {
+    line-height: 1.8;
+  }
+
+  .problem-statement,
+  .problem-solution {
+    margin-bottom: 2rem;
+  }
+
+  .problem-statement h2,
+  .problem-solution h2,
+  .problem-resources h2 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+  }
+
+  .problem-latex {
+    line-height: 1.8;
+    overflow-x: auto;
+  }
+
+  .problem-solution details {
+    border: 1px solid var(--global-divider-color);
+    border-radius: 6px;
+    padding: 0.9rem 1.2rem;
+  }
+
+  .problem-solution summary {
+    cursor: pointer;
+    font-weight: 600;
+    color: var(--global-text-color);
+  }
+
+  .solution-content {
+    padding-top: 1.2rem;
+  }
+
+  .problem-resources {
+    margin-top: 2.5rem;
+    padding-top: 1.2rem;
+    border-top: 1px solid var(--global-divider-color);
+  }
+
+  .problem-resources ul {
+    padding-left: 1.2rem;
+  }
+}
