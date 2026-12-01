@@ -17,7 +17,7 @@ mermaid:
 
 ## From Madhya Pradesh
 
-- [144 students](https://www.mtai.org.in/ioqm-2023/) qualified in IOQM 2023
+- [144 students]({{ site.data.lnk.ioqmlink_2324 }}) qualified in IOQM 2023
 - [39 students]({{ site.data.lnk.rmolink_2324 }}) qualified in RMO 2023
 
 ## Syllabus
