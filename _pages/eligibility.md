@@ -22,7 +22,7 @@ mermaid:
 
 ## Syllabus
 
-- [Algebra]({{ site.url }}{{ site.baseurl }}/algebra/)
-- [Combinatorics]({{ site.url }}{{ site.baseurl }}/combinatorics/)
-- [Geometry]({{ site.url }}{{ site.baseurl }}/geometry/)
-- [Number Theory]({{ site.url }}{{ site.baseurl }}/numbertheory/)
+- [Algebra]({{ site.url }}{{ site.baseurl }}/alg/)
+- [Combinatorics]({{ site.url }}{{ site.baseurl }}/comb/)
+- [Geometry]({{ site.url }}{{ site.baseurl }}/geo/)
+- [Number Theory]({{ site.url }}{{ site.baseurl }}/nt/)
