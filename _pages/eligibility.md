@@ -15,11 +15,6 @@ mermaid:
 {% capture moprogram %}{% include md/moprogram.md %}{% endcapture %}
 {{ moprogram | markdownify }}
 
-## From Madhya Pradesh
-
-- [144 students]({{ site.data.lnk.ioqmlink_2324 }}) qualified in IOQM 2023
-- [39 students]({{ site.data.lnk.rmolink_2324 }}) qualified in RMO 2023
-
 ## Syllabus
 
 - [Algebra]({{ site.url }}{{ site.baseurl }}/alg/)
