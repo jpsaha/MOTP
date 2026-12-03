@@ -18,7 +18,7 @@
       - qq: https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/11/RMO-Paper-english.pdf
         sol: 
         src: Non-KV and Non-JNV
-        omc: 
+        omc: https://www.youtube.com/watch?v=IW0L7im3qug
     aops:
       - qq: https://artofproblemsolving.com/community/c5199982_2026_regional_mathematics_olympiad
         cmt:
@@ -35,6 +35,7 @@
       - qq: https://drive.google.com/drive/folders/19riZEBWTDfRdRzE4kh5b3fMHqjkrfME5
         sol: https://drive.google.com/file/d/1a4752rkmPzbgAb_Z8Rw6rJ875s6FOIDP/view
         src:
+        omc: https://www.youtube.com/watch?v=Gi1Tx6Z0pvg
     aops:
       - qq: https://artofproblemsolving.com/community/c4522374_202526_ioqm_india
         discussion:
