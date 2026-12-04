@@ -12,11 +12,11 @@
     yr: 2026
     qn:
       - qq: https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/11/KV-RMO-Paper-English.pdf
-        sol: 
+        sol: https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/12/KVRMO-2026-solution-final.pdf
         src: KV or JNV
         omc:
       - qq: https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/11/RMO-Paper-english.pdf
-        sol: 
+        sol: https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/12/RMO-2026-solution-final.pdf
         src: Non-KV and Non-JNV
         omc: https://www.youtube.com/watch?v=IW0L7im3qug
     aops:
