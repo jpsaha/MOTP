@@ -8,9 +8,9 @@
 {%- assign found = false -%}
 {%- for item in site.data.past -%}
   {%- assign item_key = item.yr | remove: "-" -%}
-  {%- if item_key == keyh and item.rmo.qn[0].qq -%}
+  {%- if item_key == keyh and item.rmo.qn[1].qq -%}
     {%- assign found = true %}
-- [The paper]({{ item.rmo.qn[0].qq }}) consists of 6 questions.
+- [The paper]({{ item.rmo.qn[1].qq }}) consists of 6 questions.
   {%- endif -%}
 {%- endfor -%}
 {%- unless found %}

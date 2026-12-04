@@ -17,7 +17,9 @@
 - The paper consists of 30 questions worth 100 marks in total.
 {%- endunless %}
 - There are 10 questions worth 2 marks, 10 questions worth 3 marks, 10 questions worth 5 marks.
+{%- comment -%}
 - Poster [<i class="fa-solid fa-file-pdf fa-2x"></i>](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/06/IOQM-2026.jpeg)
+{%- endcomment %}
 - Websites (to be referred for latest updates and information)
   - [IOQM](https://ioqm.mtai.org.in/)
   - [HBCSE]({{ site.data.lnk[key] }})
