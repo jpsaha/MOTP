@@ -36,6 +36,72 @@ mermaid:
 <div class="motp-home">
 
   <section class="motp-programme-section">
+    <div class="motp-programme-icon">
+      <i class="fas fa-award"></i>
+    </div>
+
+    <div class="motp-programme-content">
+      <!-- <span class="motp-section-kicker">INDIA</span> -->
+      <h2>Indian Mathematical Olympiad Programme</h2>
+
+      <p>
+        The 
+        {% assign key = "molink_" | append: site.data.lnk.moyr | remove: "20" | remove: "--" %}
+        <a class="motp-text-link" href="{{ site.data.lnk[key] }}">
+          Indian Mathematical Olympiad program
+        </a>,
+        organized by the 
+        <a class="motp-text-link" href="{{ site.data.lnk.hbcselink }}">
+          Homi Bhabha Centre for Science Education (HBCSE)
+        </a>,
+        consists of several stages
+        through which students are selected to represent India at
+        at the following international
+        mathematical olympiads: the International Mathematical
+        Olympiad (IMO), the European Girls' Mathematical Olympiad
+        (EGMO), and the Asian Pacific Mathematics Olympiad (APMO).
+      </p>
+
+      <div class="motp-stage-list-nouvelle">
+
+        <a href="{{ '/ioqm/' | relative_url }}" class="stage-blue">
+          <strong>IOQM</strong>
+          Indian Olympiad Qualifier in Mathematics
+        </a>
+
+        <a href="{{ '/rmo/' | relative_url }}" class="stage-teal">
+          <strong>RMO</strong>
+          Regional Mathematical Olympiad
+        </a>
+
+        <a href="{{ '/inmotc/' | relative_url }}" class="stage-orange">
+          <strong>INMOTC</strong>
+          INMO Training Camp
+        </a>
+
+        <a href="{{ '/inmo/' | relative_url }}" class="stage-purple">
+          <strong>INMO</strong>
+          Indian National Mathematical Olympiad
+        </a>
+
+        <a href="{{ '/imotc/' | relative_url }}" class="stage-blue">
+          <strong>IMOTC</strong>
+          IMO Training Camp
+        </a>
+
+        <a href="{{ '/eligibility/' | relative_url }}" class="stage-orange">
+          <strong>Further stages</strong>
+          Training and selection
+        </a>
+      </div>    
+
+      <a class="motp-text-link" href="{{ '/eligibility/' | relative_url }}">
+        Learn more about the programme <i class="fas fa-arrow-right"></i>
+      </a>
+    </div>
+  </section>
+
+  <section class="motp-programme-section">
 
     <div class="motp-programme-icon">
       <i class="fas fa-globe"></i>
@@ -58,14 +124,14 @@ mermaid:
           International Mathematical Olympiad
         </a>
 
-        <a href="{{ '/apmo/' | relative_url }}" class="stage-teal">
-          <strong>APMO</strong>
-          Asian Pacific Mathematics Olympiad
-        </a>
-
-        <a href="{{ '/egmo/' | relative_url }}" class="stage-orange">
+        <a href="{{ '/egmo/' | relative_url }}" class="stage-teal">
           <strong>EGMO</strong>
           European Girls' Mathematical Olympiad
+        </a>
+
+        <a href="{{ '/apmo/' | relative_url }}" class="stage-orange">
+          <strong>APMO</strong>
+          Asian Pacific Mathematics Olympiad
         </a>
 
         <a href="{{ '/moreolympiads/' | relative_url }}" class="stage-purple">
