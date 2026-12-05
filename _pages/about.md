@@ -101,19 +101,6 @@ mermaid:
 
 ---
 
-## International Olympiads
-
-There are several Mathematical Olympiads of International repute, where students participated from India. They include
-
-- [International Mathematical Olympiad](https://www.imo-official.org/) (IMO),
-- [Asian Pacific Mathematics Olympiad](https://www.apmo-official.org/) (APMO),
-- [European Girls’ Mathematical Olympiad](https://www.egmo.org/) (EGMO),
-- [Sharygin Geometry Olympiad](https://geometry.ru/olimp/olimpsharygin.php),
-- [Iranian Geometry Olympiad](https://igo-official.com/?lang=en) (IGO),
-- [Tournament of Towns](https://www.turgor.ru/en/).
-
----
-
 {% capture intro %}{% include md/intro.md %}{% endcapture %}
 {{ intro | markdownify }}
 
