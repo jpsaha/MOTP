@@ -20,7 +20,7 @@
 {%- comment -%}
 - Poster [<i class="fa-solid fa-file-pdf fa-2x"></i>](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/06/IOQM-2026.jpeg)
 {%- endcomment %}
-- Websites (to be referred for latest updates and information)
+- Relevant information and latest updates may be found at the following websites.
   - [IOQM](https://ioqm.mtai.org.in/)
   - [HBCSE]({{ site.data.lnk[key] }})
 - A few problems from [IOQM]({{ site.url }}{{ site.baseurl }}/ioqm/) 2023 have been discussed [here]({{ site.url }}{{ site.baseurl }}/ioqm/2023/).
