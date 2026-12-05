@@ -89,6 +89,11 @@ mermaid:
           IMO Training Camp
         </a>
 
+        <!-- <a href="{{ '/egmotc/' | relative_url }}" class="stage-teal">
+          <strong>EGMOTC</strong>
+          EGMO Training Camp
+        </a> -->
+
         <a href="{{ '/eligibility/' | relative_url }}" class="stage-orange">
           <strong>Further stages</strong>
           Training and selection
