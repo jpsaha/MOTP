@@ -33,6 +33,69 @@ mermaid:
   zoomable: true
 ---
 
+<div class="motp-home">
+
+  <section class="motp-programme-section">
+
+    <div class="motp-programme-icon">
+      <i class="fas fa-globe"></i>
+    </div>
+
+    <div class="motp-programme-content">
+
+      <!-- <span class="motp-section-kicker">BEYOND INDIA</span> -->
+      <h2>International Mathematical Olympiads</h2>
+
+      <p>
+        Explore other major international mathematical competitions,
+        olympiads and problem-solving challenges.
+      </p>
+
+      <div class="motp-international-grid">
+
+        <a href="{{ '/imo/' | relative_url }}" class="stage-blue">
+          <strong>IMO</strong>
+          International Mathematical Olympiad
+        </a>
+
+        <a href="{{ '/apmo/' | relative_url }}" class="stage-teal">
+          <strong>APMO</strong>
+          Asian Pacific Mathematics Olympiad
+        </a>
+
+        <a href="{{ '/egmo/' | relative_url }}" class="stage-orange">
+          <strong>EGMO</strong>
+          European Girls' Mathematical Olympiad
+        </a>
+
+        <a href="{{ '/moreolympiads/' | relative_url }}" class="stage-purple">
+          <strong>Sharygin Geometry Olympiad</strong>
+          International geometry competition
+        </a>
+
+        <a href="{{ '/moreolympiads/' | relative_url }}" class="stage-blue">
+          <strong>Iranian Geometry Olympiad</strong>
+          International geometry competition
+        </a>
+
+        <a href="{{ '/moreolympiads/' | relative_url }}" class="stage-teal">
+          <strong>Tournament of Towns</strong>
+          International mathematical competition
+        </a>
+
+      </div>
+
+      <a class="motp-text-link" href="{{ '/moreolympiads/' | relative_url }}">
+        Explore more mathematical olympiads
+        <i class="fas fa-arrow-right"></i>
+      </a>
+
+    </div>
+
+  </section>
+
+</div>
+
 {% capture lnmo %}{% include mdcode/lnmoall.md %}{% endcapture %}
 {{ lnmo | markdownify }}
 
