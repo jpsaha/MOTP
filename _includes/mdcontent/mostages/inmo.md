@@ -17,6 +17,8 @@
 - The paper consists of 6 questions.
 {%- endunless %}
 - It requires writing detailed proofs.
+- Relevant information and latest updates may be found at the following website.
+  - [HBCSE]({{ site.data.lnk[key] }})
   {%- assign key = "inmolink_" | append: site.data.lnk.moyr | remove: "20" | remove: "--" -%}
   {%- if site.data.lnk[key] %}
 - The result of INMO {{ site.data.lnk.moyr | split: "--" | last }} may be found at [this link]({{ site.data.lnk[key] }}).
