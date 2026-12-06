@@ -463,6 +463,22 @@
     }
   }  
 
+  /* International olympiad links in programme introduction */
+
+  .motp-international-link {
+    display: inline;
+    color: var(--stage-color);
+    font-weight: 650;
+    text-decoration: none;
+    transition: color 0.2s ease;
+
+    &:hover {
+      color: var(--stage-color);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+  }  
+  
   /* ----------------------------------------------------------
      Subject cards
      ---------------------------------------------------------- */

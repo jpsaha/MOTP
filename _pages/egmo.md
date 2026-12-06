@@ -23,7 +23,7 @@ giscus_comments: true
 - Participation in the EGMO is by invitation only. Each invited country sends a team consisting of up to four contestants.
 - In the recent past,
   - France was the host for [EGMO2026](https://www.egmo.org/egmos/egmo15/).
-  - Kosovo is the host for [EGMO2025](https://www.egmo.org/egmos/egmo14/).
+  - Kosovo was the host for [EGMO2025](https://www.egmo.org/egmos/egmo14/),
   - Georgia was the host for [EGMO2024](https://www.egmo.org/egmos/egmo13/),
   - Slovenia was the host for [EGMO2023](https://www.egmo.org/egmos/egmo12/),
   - Hungary was the host for [EGMO2022](https://www.egmo.org/egmos/egmo11/).
