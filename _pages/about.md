@@ -35,6 +35,82 @@ mermaid:
 
 <div class="motp-home">
 
+  <section class="motp-home-section">
+    <div class="motp-section-heading">
+      <span class="motp-section-kicker">GET STARTED</span>
+      <h2>Explore</h2>
+      <p>
+        Find problems, notes and information about mathematical
+        olympiads.
+      </p>
+    </div>
+
+    <div class="motp-feature-grid">
+
+      <a href="{{ '/eligibility/' | relative_url }}"
+         class="motp-feature-card motp-feature-blue">
+        <span class="motp-feature-icon">
+          <i class="fas fa-graduation-cap"></i>
+        </span>
+        <span class="motp-feature-content">
+          <strong>Olympiad Programme</strong>
+          <span>
+            Information about IOQM, RMO, INMO and the subsequent
+            stages of the Indian Mathematical Olympiad Programme.
+          </span>
+          <span class="motp-card-link">Explore the programme <i class="fas fa-arrow-right"></i></span>
+        </span>
+      </a>
+
+      <a href="{{ '/pastpapers/' | relative_url }}"
+         class="motp-feature-card motp-feature-teal">
+        <span class="motp-feature-icon">
+          <i class="fas fa-file-pdf"></i>
+        </span>
+        <span class="motp-feature-content">
+          <strong>Problem Library</strong>
+          <span>
+            Explore past question papers and collections of mathematical
+            olympiad problems.
+          </span>
+          <span class="motp-card-link">Browse problems <i class="fas fa-arrow-right"></i></span>
+        </span>
+      </a>
+
+      <a href="{{ '/notes/' | relative_url }}"
+         class="motp-feature-card motp-feature-orange">
+        <span class="motp-feature-icon">
+          <i class="fas fa-book-open"></i>
+        </span>
+        <span class="motp-feature-content">
+          <strong>Lecture Notes</strong>
+          <span>
+            Explore mathematical ideas and techniques through 
+            topic-wise notes on some key areas of olympiad mathematics.
+          </span>
+          <span class="motp-card-link">Explore lecture notes <i class="fas fa-arrow-right"></i></span>
+        </span>
+      </a>
+
+      <a href="{{ '/resources/' | relative_url }}"
+         class="motp-feature-card motp-feature-purple">
+        <span class="motp-feature-icon">
+          <i class="fas fa-book-reader"></i>
+        </span>
+        <span class="motp-feature-content">
+          <strong>Training and Resources</strong>
+          <span>
+            Browse books, useful websites, training programmes 
+            and other resources that may be helpful in exploring 
+            mathematical problem solving.
+          </span>
+          <span class="motp-card-link">Browse resources <i class="fas fa-arrow-right"></i></span>
+        </span>
+      </a>
+
+    </div>
+  </section>
+
   <section class="motp-programme-section">
     <div class="motp-programme-icon">
       <i class="fas fa-award"></i>
@@ -218,7 +294,7 @@ is a British mathematician. He has been the [leader of the UK IMO team](https://
 - To provide a brief introduction to Mathematical Olympiad.
 - To serve as a website for the [MOPSS]({{ site.url }}{{ site.baseurl }}/MOPSS/) program at IISER Bhopal, to be held in person, from August 2024 to November 2024.
   - We have plans to post notes containing the details of those sessions.
-- To provide handouts on the topics of [Algebra]({{ site.url }}{{ site.baseurl }}/Algebra/), [Combinatorics]({{ site.url }}{{ site.baseurl }}/Combinatorics/), [Geometry]({{ site.url }}{{ site.baseurl }}/Geometry/), and [Number Theory]({{ site.url }}{{ site.baseurl }}/NumberTheory/), and to have them arranged across different sub-topics.
+- To provide handouts on the topics of [Algebra]({{ site.url }}{{ site.baseurl }}/alg/), [Combinatorics]({{ site.url }}{{ site.baseurl }}/comb/), [Geometry]({{ site.url }}{{ site.baseurl }}/geo/), and [Number Theory]({{ site.url }}{{ site.baseurl }}/nt/), and to have them arranged across different sub-topics.
   - These notes may be helpful to the students who would like to have a look at some of the past RMO problems, in order to have an idea of the notions/topics involved, and/or to have a glimpse before getting started, or just curious about it.
   - These notes may also be helpful to the students, who would like to prepare and would like to have the relevant questions organized across the topics and sub-topics.
     {% enddetails %}
