@@ -449,6 +449,20 @@
     }
   }
 
+  /* Programme introduction paragraph */
+
+  .motp-programme-intro {
+    max-width: 850px;
+    margin: 0 0 1.2rem;
+    color: var(--global-text-color-light);
+    font-size: 0.95rem;
+    line-height: 1.8;
+
+    .motp-text-link {
+      display: inline;
+    }
+  }  
+
   /* ----------------------------------------------------------
      Subject cards
      ---------------------------------------------------------- */
