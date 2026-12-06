@@ -175,11 +175,6 @@ mermaid:
 {% capture intro %}{% include md/intro.md %}{% endcapture %}
 {{ intro | markdownify }}
 
----
-
-{% capture moprogram %}{% include md/moprogram.md %}{% endcapture %}
-{{ moprogram | markdownify }}
-
 ## Why math olympiads are a valuable experience for high schoolers
 
 {% details Click here to know more %}
