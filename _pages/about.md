@@ -44,22 +44,23 @@ mermaid:
       <!-- <span class="motp-section-kicker">INDIA</span> -->
       <h2>Indian Mathematical Olympiad Programme</h2>
 
-      <p>
+      <p class="motp-programme-intro">
         The 
         {% assign key = "molink_" | append: site.data.lnk.moyr | remove: "20" | remove: "--" %}
-        <a class="motp-text-link" href="{{ site.data.lnk[key] }}">
-          Indian Mathematical Olympiad program
-        </a>,
-        organized by the 
-        <a class="motp-text-link" href="{{ site.data.lnk.hbcselink }}">
-          Homi Bhabha Centre for Science Education (HBCSE)
-        </a>,
-        consists of several stages
-        through which students are selected to represent India at
-        at the following international
-        mathematical olympiads: the International Mathematical
-        Olympiad (IMO), the European Girls' Mathematical Olympiad
-        (EGMO), and the Asian Pacific Mathematics Olympiad (APMO).
+        <a class="motp-text-link" href="{{ site.data.lnk[key] }}">Indian Mathematical Olympiad Programme</a>,
+        organized by the
+        <a class="motp-text-link" href="{{ site.data.lnk.hbcselink }}">Homi Bhabha Centre for Science Education (HBCSE)</a>,
+        consists of several stages through which students are selected
+        to represent India at the following international mathematical
+        olympiads: the
+        <a class="motp-international-link stage-blue"
+          href="{{ '/imo/' | relative_url }}">International Mathematical Olympiad (IMO)</a>,
+        the
+        <a class="motp-international-link stage-teal"
+          href="{{ '/egmo/' | relative_url }}">European Girls' Mathematical Olympiad (EGMO)</a>,
+        and the
+        <a class="motp-international-link stage-orange"
+          href="{{ '/apmo/' | relative_url }}">Asian Pacific Mathematics Olympiad (APMO)</a>.
       </p>
 
       <div class="motp-stage-list-nouvelle">
