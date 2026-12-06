@@ -52,15 +52,24 @@ mermaid:
         <a class="motp-text-link" href="{{ site.data.lnk.hbcselink }}">Homi Bhabha Centre for Science Education (HBCSE)</a>,
         consists of several stages through which students are selected
         to represent India at the following international mathematical
-        olympiads: the
+        olympiads: 
+        the
         <a class="motp-international-link stage-blue"
-          href="{{ '/imo/' | relative_url }}">International Mathematical Olympiad (IMO)</a>,
+          href="https://www.imo-official.org">International Mathematical Olympiad (IMO)</a>,
         the
         <a class="motp-international-link stage-teal"
-          href="{{ '/egmo/' | relative_url }}">European Girls' Mathematical Olympiad (EGMO)</a>,
+          href="https://www.egmo.org">European Girls' Mathematical Olympiad (EGMO)</a>,
         and the
         <a class="motp-international-link stage-orange"
-          href="{{ '/apmo/' | relative_url }}">Asian Pacific Mathematics Olympiad (APMO)</a>.
+          href="https://www.apmo-official.org">Asian Pacific Mathematics Olympiad (APMO)</a>.
+        <!-- <a class="motp-international-link stage-blue"
+          href="https://www.imo-official.org">IMO</a>
+        &nbsp;·&nbsp;
+        <a class="motp-international-link stage-teal"
+          href="https://www.egmo.org">EGMO</a>
+        &nbsp;·&nbsp;
+        <a class="motp-international-link stage-orange"
+          href="https://www.apmo-official.org">APMO</a>. -->
       </p>
 
       <div class="motp-stage-list-nouvelle">
