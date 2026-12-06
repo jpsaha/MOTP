@@ -15,8 +15,7 @@ pretty_table: true
   <div class="notes-intro">
     <p>
       Explore mathematical concepts, techniques and problem-solving methods
-      through topic-wise lecture notes for IOQM, RMO, INMO and other
-      mathematical olympiads.
+      through topic-wise lecture notes.
     </p>
   </div>
 
