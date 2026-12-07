@@ -292,7 +292,7 @@ is a British mathematician. He has been the [leader of the UK IMO team](https://
 {% details Click here to know %}
 
 - To provide a brief introduction to Mathematical Olympiad.
-- To serve as a website for the [MOPSS]({{ site.url }}{{ site.baseurl }}/MOPSS/) program at IISER Bhopal, to be held in person, from August 2024 to November 2024.
+- To serve as a website for the [MOPSS]({{ site.url }}{{ site.baseurl }}/MOPSS/) program at IISER Bhopal, held in person.
   - We have plans to post notes containing the details of those sessions.
 - To provide handouts on the topics of [Algebra]({{ site.url }}{{ site.baseurl }}/alg/), [Combinatorics]({{ site.url }}{{ site.baseurl }}/comb/), [Geometry]({{ site.url }}{{ site.baseurl }}/geo/), and [Number Theory]({{ site.url }}{{ site.baseurl }}/nt/), and to have them arranged across different sub-topics.
   - These notes may be helpful to the students who would like to have a look at some of the past RMO problems, in order to have an idea of the notions/topics involved, and/or to have a glimpse before getting started, or just curious about it.
